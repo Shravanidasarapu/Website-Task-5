@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sravani Portfolio</title>
+</head>
+<body>
+<h1>Hi, I'm Sravani</h1>
+<p>DevOps Intern | Learning GitHub Pages</p>
+<p>This is my first live website hosted for FREE!</p>
+</body>
+</html>
